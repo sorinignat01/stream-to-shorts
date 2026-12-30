@@ -1,0 +1,11 @@
+{
+  "_note": "Mood tags for music/ (id -> moods). Moods: tense, funny, epic, chill, sad. Hand-made from track names and the build_sfx.py mood (hype/chill/tense); rebuilding catalog.json does not touch this file. Tracks missing here fall back to their catalog mood (hype = epic+funny).",
+  "music/mixkit-21-445": ["funny", "epic"],
+  "music/mixkit-driving-ambition-32": ["epic", "tense"],
+  "music/mixkit-eyes-in-the-puddle-257": ["tense", "sad"],
+  "music/mixkit-purple-js-453": ["chill", "sad"],
+  "music/mixkit-trap-305": ["funny", "tense"],
+  "music/mixkit-we-own-the-night-roll-out-320": ["epic"],
+  "music/mixkit-zay-zay-309": ["funny", "chill"],
+  "music/podcast-background-music-while-talking-i": ["chill"]
+}

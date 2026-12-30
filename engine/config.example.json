@@ -1,0 +1,40 @@
+{
+  "streamers": [
+    {"name": "example_twitch", "url": "https://www.twitch.tv/CHANNEL"},
+    {"name": "example_kick", "url": "https://kick.com/CHANNEL"},
+    {"name": "example_youtube", "url": "https://www.youtube.com/@CHANNEL/live"}
+  ],
+
+  "poll_minutes": 2,
+  "quality": "1080p60,1080p,best",
+  "chunk_minutes": 10,
+  "delete_old_chunks": true,
+
+  "pre_roll_seconds": 40,
+  "post_roll_seconds": 25,
+  "min_gap_seconds": 90,
+  "max_clips_per_chunk": 3,
+  "score_threshold": 4.0,
+
+  "chat_lag_seconds": 5,
+  "chat_keywords": ["LUL", "LMAO", "KEKW", "OMEGALUL", "ICANT", "LOL", "HAHA", "XD", "😂", "🤣", "💀", "W", "POG", "POGGERS", "CLIP", "CLIP IT", "NO WAY", "WTF", "OMG"],
+  "weights": {"audio": 1.0, "chat": 1.2, "keywords": 1.0},
+  "content_language": "auto",
+  "voice": "male",
+  "auto_ranking": true,
+  "min_viral_score": 7,
+
+  "vertical": true,
+  "game": "auto",
+
+  "discord": {
+    "bot_token": "",
+    "channel_id": ""
+  },
+
+  "postforme": {
+    "api_key": "",
+    "social_account_ids": [],
+    "caption": "{streamer} 😂 #gta #clips"
+  }
+}

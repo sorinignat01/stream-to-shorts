@@ -1,0 +1,14 @@
+.venv/
+data/
+app/node_modules/
+app/dist/
+dist/
+config.test.json
+*.log
+.DS_Store
+__pycache__/
+engine/models/
+voices/
+.venv-voice/
+engine/bin/
+*.laugh.npy
